@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+             Registration form
+        </title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color:rgb(36, 138, 116);
+            }
+            
+            div{
+                margin: 100px;
+                margin-top: 10px;
+                margin-left: 25%;
+                padding: 0px;
+                color: aliceblue;
+                background-color:lavender ;
+                height: 700px ;
+                width: 500px;
+                text-align: center;
+                border:5px #ff7eb3 solid;
+                border-radius:2.5%;
+            }
+            p{
+               color:black
+
+            }
+            h3{
+                color: black
+            }
+            input{
+                border: 2.5%;
+            }
+            .radio{
+                color: black;
+            }
+            .radio:hover {
+            color:white;
+            background-color:aqua;
+            }
+        </style>
+   </head>
+   <body>
+    <div class="content">
+        <h3><u>Registration Form</u></h3>
+        <br><br>
+     <p>first name:</p>
+     <input type="text" name="first name">
+     <br>
+
+     <p>last name:</p>
+     <input type="text" name="last name">
+     <br>
+
+     <p>email:</p>
+     <input type="text" name="email">
+     <br>
+
+     <p>gender:</p>
+     <label class="radio">
+      <input type="radio" name="gender" value="male">Male
+    </label>
+    <label class="radio">
+      <input type="radio" name="gender" value="Female">Female<br><br>
+      </label>
+     <br>
+
+     <p>Institute:</p>
+     <input type="text" name="email">
+     <br>
+    
+     <p>Course:</p>
+                 <Select name="course">
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+    </Select><br><br>
+    <input type="submit" value="Register">
+    <br><br>
+    </div>
+   </body>
+</html>
