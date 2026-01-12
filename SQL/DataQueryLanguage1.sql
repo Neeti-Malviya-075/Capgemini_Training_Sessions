@@ -1,0 +1,1 @@
+SELECT "Ename","Sal","Deptno" FROM public."Emp" WHERE "Deptno"=20 or "Deptno"=30 or "Deptno"=40;
